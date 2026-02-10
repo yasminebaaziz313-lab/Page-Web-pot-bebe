@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Petits Pots du Monde — Nourriture bébé</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Petits Pots du Monde</h1>
+    <p>Nourriture pour bébé inspirée des saveurs du monde : Afrique, Asie, Amérique, Europe.</p>
+
+    <nav>
+      <ul>
+        <li><a href="#boutique">Boutique</a></li>
+        <li><a href="#nouveautes">Nouveautés</a></li>
+        <li><a href="#packs">Packs</a></li>
+        <li><a href="#valeurs">Nos valeurs</a></li>
+        <li><a href="#avis">Avis</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#panier">Panier</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section aria-labelledby="hero-title">
+      <h2 id="hero-title">Faites voyager les papilles… en douceur</h2>
+      <p>Des recettes adaptées aux bébés, avec des ingrédients simples et des inspirations culinaires du monde entier.</p>
+      <ul>
+        <li>Recettes par âge (4+ / 6+ / 8+ / 12+ mois)</li>
+        <li>Ingrédients clairs et traçables</li>
+        <li>Goûts variés : légumes, fruits, céréales, protéines</li>
+      </ul>
+      <p>
+        <a href="#boutique">Découvrir la boutique</a>
+        |
+        <a href="#packs">Voir les packs</a>
+      </p>
+    </section>
+
+    <section id="nouveautes" aria-labelledby="new-title">
+      <h2 id="new-title">Nouveautés</h2>
+      <article>
+        <h3>Asie — Patate douce & coco (6+ mois)</h3>
+        <p>Une texture onctueuse et un goût tout doux.</p>
+        <p><strong>Format :</strong> 120 g — <strong>Prix :</strong> 2,90 €</p>
+        <p><a href="#produit-asie-1">Voir le produit</a></p>
+      </article>
+      <article>
+        <h3>Afrique — Carotte & pois chiches (8+ mois)</h3>
+        <p>Une recette riche en saveurs, pensée pour les petites cuillères.</p>
+        <p><strong>Format :</strong> 190 g — <strong>Prix :</strong> 3,40 €</p>
+        <p><a href="#produit-afrique-1">Voir le produit</a></p>
+      </article>
+      <article>
+        <h3>Amérique — Maïs doux & courge (6+ mois)</h3>
+        <p>Une association réconfortante et naturellement sucrée.</p>
+        <p><strong>Format :</strong> 120 g — <strong>Prix :</strong> 2,90 €</p>
+        <p><a href="#produit-amerique-1">Voir le produit</a></p>
+      </article>
+    </section>
+
+    <section id="boutique" aria-labelledby="shop-title">
+      <h2 id="shop-title">Boutique</h2>
+
+      <section aria-labelledby="filters-title">
+        <h3 id="filters-title">Filtres</h3>
+        <form action="#" method="get">
+          <fieldset>
+            <legend>Région</legend>
+            <label><input type="checkbox" name="region" value="afrique" /> Afrique</label><br />
+            <label><input type="checkbox" name="region" value="asie" /> Asie</label><br />
+            <label><input type="checkbox" name="region" value="amerique" /> Amérique</label><br />
+            <label><input type="checkbox" name="region" value="europe" /> Europe</label><br />
+          </fieldset>
+
+          <fieldset>
+            <legend>Âge</legend>
+            <label><input type="radio" name="age" value="4" /> 4+ mois</label><br />
+            <label><input type="radio" name="age" value="6" /> 6+ mois</label><br />
+            <label><input type="radio" name="age" value="8" /> 8+ mois</label><br />
+            <label><input type="radio" name="age" value="12" /> 12+ mois</label><br />
+            <label><input type="radio" name="age" value="tous" checked="checked" /> Tous</label><br />
+          </fieldset>
+
+          <fieldset>
+            <legend>Allergènes</legend>
+            <label><input type="checkbox" name="sans" value="gluten" /> Sans gluten</label><br />
+            <label><input type="checkbox" name="sans" value="lait" /> Sans lait</label><br />
+            <label><input type="checkbox" name="sans" value="oeuf" /> Sans œuf</label><br />
+          </fieldset>
+
+          <fieldset>
+            <legend>Recherche</legend>
+            <label for="q">Mot-clé</label><br />
+            <input id="q" name="q" type="search" placeholder="Ex : patate douce, mangue, lentilles..." />
+          </fieldset>
+
+          <p>
+            <button type="submit">Appliquer</button>
+            <button type="reset">Réinitialiser</button>
+          </p>
+        </form>
+      </section>
+
+      <section aria-labelledby="products-title">
+        <h3 id="products-title">Produits</h3>
+
+        <article id="produit-afrique-1">
+          <h4>Afrique — Carotte & pois chiches (8+ mois)</h4>
+          <p><strong>Description :</strong> Purée texturée, adaptée à la diversification.</p>
+          <p><strong>Ingrédients :</strong> carotte, pois chiches, eau de cuisson.</p>
+          <p><strong>Format :</strong> 190 g — <strong>Prix :</strong> 3,40 €</p>
+          <form action="#" method="post">
+            <label for="qty-afrique-1">Quantité</label>
+            <input id="qty-afrique-1" name="qty-afrique-1" type="number" min="1" value="1" />
+            <button type="submit">Ajouter au panier</button>
+          </form>
+        </article>
+
+        <article id="produit-asie-1">
+          <h4>Asie — Patate douce & coco (6+ mois)</h4>
+          <p><strong>Description :</strong> Texture lisse, goût doux et rond.</p>
+          <p><strong>Ingrédients :</strong> patate douce, lait de coco, eau.</p>
+          <p><strong>Format :</strong> 120 g — <strong>Prix :</strong> 2,90 €</p>
+          <form action="#" method="post">
+            <label for="qty-asie-1">Quantité</label>
+            <input id="qty-asie-1" name="qty-asie-1" type="number" min="1" value="1" />
+            <button type="submit">Ajouter au panier</button>
+          </form>
+        </article>
+
+        <article id="produit-amerique-1">
+          <h4>Amérique — Maïs doux & courge (6+ mois)</h4>
+          <p><strong>Description :</strong> Onctueux, naturellement sucré.</p>
+          <p><strong>Ingrédients :</strong> courge, maïs doux, eau.</p>
+          <p><strong>Format :</strong> 120 g — <strong>Prix :</strong> 2,90 €</p>
+          <form action="#" method="post">
+            <label for="qty-amerique-1">Quantité</label>
+            <input id="qty-amerique-1" name="qty-amerique-1" type="number" min="1" value="1" />
+            <button type="submit">Ajouter au panier</button>
+          </form>
+        </article>
+
+        <article id="produit-europe-1">
+          <h4>Europe — Pomme & poire (4+ mois)</h4>
+          <p><strong>Description :</strong> Une recette classique, simple et rassurante.</p>
+          <p><strong>Ingrédients :</strong> pomme, poire.</p>
+          <p><strong>Format :</strong> 120 g — <strong>Prix :</strong> 2,50 €</p>
+          <form action="#" method="post">
+            <label for="qty-europe-1">Quantité</label>
+            <input id="qty-europe-1" name="qty-europe-1" type="number" min="1" value="1" />
+            <button type="submit">Ajouter au panier</button>
+          </form>
+        </article>
+
+        <article id="produit-mix-1">
+          <h4>Mix — Lentilles & légumes du jardin (12+ mois)</h4>
+          <p><strong>Description :</strong> Une recette plus complète pour les grands bébés.</p>
+          <p><strong>Ingrédients :</strong> lentilles, carotte, courgette, eau.</p>
+          <p><strong>Format :</strong> 200 g — <strong>Prix :</strong> 3,70 €</p>
+          <form action="#" method="post">
+            <label for="qty-mix-1">Quantité</label>
+            <input id="qty-mix-1" name="qty-mix-1" type="number" min="1" value="1" />
+            <button type="submit">Ajouter au panier</button>
+          </form>
+        </article>
+
+      </section>
+    </section>
+
+    <section id="packs" aria-labelledby="packs-title">
+      <h2 id="packs-title">Packs découverte</h2>
+
+      <article>
+        <h3>Pack “Tour du Monde” (12 petits pots)</h3>
+        <p>Un assortiment Afrique / Asie / Amérique / Europe pour varier les goûts.</p>
+        <p><strong>Prix :</strong> 32,90 €</p>
+        <form action="#" method="post">
+          <label for="qty-pack-1">Quantité</label>
+          <input id="qty-pack-1" name="qty-pack-1" type="number" min="1" value="1" />
+          <button type="submit">Ajouter au panier</button>
+        </form>
+      </article>
+
+      <article>
+        <h3>Pack “Fruits du Monde” (8 petits pots)</h3>
+        <p>Des fruits doux, des associations simples, parfait pour débuter.</p>
+        <p><strong>Prix :</strong> 19,90 €</p>
+        <form action="#" method="post">
+          <label for="qty-pack-2">Quantité</label>
+          <input id="qty-pack-2" name="qty-pack-2" type="number" min="1" value="1" />
+          <button type="submit">Ajouter au panier</button>
+        </form>
+      </article>
+
+      <article>
+        <h3>Pack “Légumes du Monde” (8 petits pots)</h3>
+        <p>Des légumes variés pour explorer les textures et les goûts.</p>
+        <p><strong>Prix :</strong> 21,90 €</p>
+        <form action="#" method="post">
+          <label for="qty-pack-3">Quantité</label>
+          <input id="qty-pack-3" name="qty-pack-3" type="number" min="1" value="1" />
+          <button type="submit">Ajouter au panier</button>
+        </form>
+      </article>
+    </section>
+
+    <section id="panier" aria-labelledby="cart-title">
+      <h2 id="cart-title">Panier</h2>
+      <p>Votre panier est prêt. (Démonstration HTML : aucun calcul automatique.)</p>
+
+      <table>
+        <caption>Récapitulatif</caption>
+        <thead>
+          <tr>
+            <th scope="col">Produit</th>
+            <th scope="col">Quantité</th>
+            <th scope="col">Prix</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Exemple : Asie — Patate douce & coco</td>
+            <td>1</td>
+            <td>2,90 €</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row">Total</th>
+            <td></td>
+            <td>2,90 €</td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <p><a href="#checkout">Passer au paiement</a></p>
+    </section>
+
+    <section id="checkout" aria-labelledby="checkout-title">
+      <h2 id="checkout-title">Paiement</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Coordonnées</legend>
+
+          <label for="prenom">Prénom</label><br />
+          <input id="prenom" name="prenom" type="text" autocomplete="given-name" required="required" /><br /><br />
+
+          <label for="nom">Nom</label><br />
+          <input id="nom" name="nom" type="text" autocomplete="family-name" required="required" /><br /><br />
+
+          <label for="email">Email</label><br />
+          <input id="email" name="email" type="email" autocomplete="email" required="required" /><br /><br />
+
+          <label for="tel">Téléphone</label><br />
+          <input id="tel" name="tel" type="tel" autocomplete="tel" /><br />
+        </fieldset>
+
+        <fieldset>
+          <legend>Adresse de livraison</legend>
+
+          <label for="adresse">Adresse</label><br />
+          <input id="adresse" name="adresse" type="text" autocomplete="street-address" required="required" /><br /><br />
+
+          <label for="cp">Code postal</label><br />
+          <input id="cp" name="cp" type="text" autocomplete="postal-code" required="required" /><br /><br />
+
+          <label for="ville">Ville</label><br />
+          <input id="ville" name="ville" type="text" autocomplete="address-level2" required="required" /><br /><br />
+
+          <label for="pays">Pays</label><br />
+          <input id="pays" name="pays" type="text" autocomplete="country-name" value="France" /><br />
+        </fieldset>
+
+        <fieldset>
+          <legend>Choix de livraison</legend>
+          <label><input type="radio" name="livraison" value="standard" checked="checked" /> Standard (48-72h)</label><br />
+          <label><input type="radio" name="livraison" value="express" /> Express (24h)</label><br />
+        </fieldset>
+
+        <fieldset>
+          <legend>Paiement</legend>
+          <label><input type="radio" name="paiement" value="cb" checked="checked" /> Carte bancaire</label><br />
+          <label><input type="radio" name="paiement" value="paypal" /> PayPal</label><br />
+          <label><input type="radio" name="paiement" value="virement" /> Virement</label><br />
+        </fieldset>
+
+        <fieldset>
+          <legend>Message (optionnel)</legend>
+          <label for="msg">Indications de livraison</label><br />
+          <textarea id="msg" name="msg" rows="4" cols="40" placeholder="Code, étage, digicode, etc."></textarea>
+        </fieldset>
+
+        <p>
+          <label>
+            <input type="checkbox" name="cgu" required="required" />
+            J’accepte les conditions générales de vente.
+          </label>
+        </p>
+
+        <p>
+          <button type="submit">Valider et payer</button>
+        </p>
+      </form>
+    </section>
+
+    <section id="valeurs" aria-labelledby="values-title">
+      <h2 id="values-title">Nos valeurs</h2>
+      <ul>
+        <li><strong>Simplicité :</strong> des recettes courtes, sans blabla.</li>
+        <li><strong>Douceur :</strong> des goûts adaptés aux bébés.</li>
+        <li><strong>Découverte :</strong> un voyage culinaire progressif.</li>
+        <li><strong>Transparence :</strong> ingrédients listés clairement.</li>
+      </ul>
+    </section>
+
+    <section id="avis" aria-labelledby="reviews-title">
+      <h2 id="reviews-title">Avis</h2>
+
+      <article>
+        <h3>Camille</h3>
+        <p>“Mon bébé adore découvrir de nouveaux goûts, et moi j’aime la liste d’ingrédients très simple.”</p>
+      </article>
+
+      <article>
+        <h3>Rayan</h3>
+        <p>“Le pack Tour du Monde est super pratique. Ça change des classiques.”</p>
+      </article>
+
+      <article>
+        <h3>Inès</h3>
+        <p>“Livraison rapide, textures parfaites pour 6-8 mois.”</p>
+      </article>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">FAQ</h2>
+
+      <details>
+        <summary>À partir de quel âge ?</summary>
+        <p>Nos recettes sont indiquées par tranche d’âge (4+ / 6+ / 8+ / 12+ mois). Suivez les recommandations de votre professionnel de santé.</p>
+      </details>
+
+      <details>
+        <summary>Comment conserver les petits pots ?</summary>
+        <p>À conserver selon l’étiquetage. Après ouverture, conserver au réfrigérateur et consommer rapidement.</p>
+      </details>
+
+      <details>
+        <summary>Y a-t-il des allergènes ?</summary>
+        <p>Chaque fiche produit liste les ingrédients. Utilisez les filtres “sans” pour affiner.</p>
+      </details>
+
+      <details>
+        <summary>Livrez-vous partout ?</summary>
+        <p>Oui, selon les options disponibles au moment de la commande.</p>
+      </details>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>Une question ? Écrivez-nous via le formulaire ci-dessous.</p>
+
+      <form action="#" method="post">
+        <label for="contact-nom">Nom</label><br />
+        <input id="contact-nom" name="contact-nom" type="text" required="required" /><br /><br />
+
+        <label for="contact-email">Email</label><br />
+        <input id="contact-email" name="contact-email" type="email" required="required" /><br /><br />
+
+        <label for="contact-sujet">Sujet</label><br />
+        <input id="contact-sujet" name="contact-sujet" type="text" /><br /><br />
+
+        <label for="contact-message">Message</label><br />
+        <textarea id="contact-message" name="contact-message" rows="6" cols="50" required="required"></textarea><br /><br />
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© Petits Pots du Monde</p>
+    <nav>
+      <ul>
+        <li><a href="#valeurs">Nos valeurs</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#checkout">Paiement</a></li>
+      </ul>
+    </nav>
+    <p><small>Ce site est un exemple HTML (sans CSS ni JavaScript).</small></p>
+  </footer>
+  
+<script src="script.js"></script>
+</body>
+</html>
